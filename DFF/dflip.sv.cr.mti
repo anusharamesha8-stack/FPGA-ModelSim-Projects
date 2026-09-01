@@ -1,0 +1,8 @@
+dflip.sv {1 {vlog -work work -sv -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
+-- Compiling module d_flip_flop
+
+Top level modules:
+	d_flip_flop
+
+} {} {}}

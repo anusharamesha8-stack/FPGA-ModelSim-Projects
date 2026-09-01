@@ -1,0 +1,6 @@
+{C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/faa_tb.v} {0 {vlog -work work -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/faa_tb.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
+** Error: (vlog-13053) C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/faa_tb.v(1): near "'t": Illegal base specifier in numeric constant.
+** Error: (vlog-13069) C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/faa_tb.v(1): near "'t": syntax error, unexpected BASE, expecting class.
+
+} {3.0 5.0} {}}

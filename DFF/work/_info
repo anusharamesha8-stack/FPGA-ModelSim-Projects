@@ -1,0 +1,105 @@
+m255
+K4
+z2
+!s11f vlog 2021.1 2021.02, Feb  3 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Full Adder
+vd_ff
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1788159603
+!i10b 1
+!s100 g:A3?bWO]=WL[8]^2U][83
+IfEaP9BUW92H@:?OziYfLZ2
+S1
+Z1 dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF
+w1788159518
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/d_ff.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/d_ff.sv
+!i122 5
+L0 1 10
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 OV;L;2021.1;73
+r1
+!s85 0
+31
+!s108 1788159603.000000
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/d_ff.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/d_ff.sv|
+!i113 1
+Z4 o-work work -sv
+Z5 tCvgOpt 0
+vd_ff_tb
+!s110 1788158697
+!i10b 1
+!s100 I4aR:CTG^nTecUR<:lWnM2
+I4APc9<8mQCzdz036TC>XX3
+R1
+w1788158286
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dff_tb.v
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dff_tb.v
+!i122 2
+L0 1 27
+R2
+R3
+r1
+!s85 0
+31
+!s108 1788158697.000000
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dff_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dff_tb.v|
+!i113 1
+o-work work
+R5
+vd_flip_flop
+R0
+!s110 1788160103
+!i10b 1
+!s100 Wo?IjcEbNa5LBcZ:S_`:f1
+I7_hTFFDggB=@NCD6L6iCV0
+S1
+R1
+w1788159975
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip.sv
+!i122 6
+L0 1 11
+R2
+R3
+r1
+!s85 0
+31
+!s108 1788160103.000000
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip.sv|
+!i113 1
+R4
+R5
+vd_flip_flop_tb
+R0
+!s110 1788160813
+!i10b 1
+!s100 65n;kJ`V_`Q69d1Pg3l?Z3
+I1;_Ti]d1eDNlBz_;LVI2K1
+S1
+R1
+w1788159983
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip_tb.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip_tb.sv
+!i122 8
+L0 1 43
+R2
+R3
+r1
+!s85 0
+31
+!s108 1788160813.000000
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dflip_tb.sv|
+!i113 1
+R4
+R5

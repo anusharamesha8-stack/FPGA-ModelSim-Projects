@@ -1,0 +1,15 @@
+upc_tb.sv {1 {vlog -work work -sv -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc_tb.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
+-- Compiling module tb_up_counter_4bit
+
+Top level modules:
+	tb_up_counter_4bit
+
+} {} {}} upc.sv {1 {vlog -work work -sv -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
+-- Compiling module up_counter_4bit
+
+Top level modules:
+	up_counter_4bit
+
+} {} {}}

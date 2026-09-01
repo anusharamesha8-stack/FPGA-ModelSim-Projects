@@ -1,0 +1,53 @@
+m255
+K4
+z2
+!s11f vlog 2021.1 2021.02, Feb  3 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4 Bit ALU
+valu4
+!s110 1787815672
+!i10b 1
+!s100 i<RSbEGb>m7L@;0<7f`E_1
+IWffDQRze[@[gYFC2?=cck3
+R0
+w1787814100
+8alu4.v
+Falu4.v
+!i122 0
+L0 3 63
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 OV;L;2021.1;73
+r1
+!s85 0
+31
+!s108 1787815672.000000
+!s107 alu4.v|
+!s90 -reportprogress|300|alu4.v|
+!i113 1
+Z3 tCvgOpt 0
+valu4_tb
+!s110 1787815685
+!i10b 1
+!s100 UV]66d`TOUn9G`MW;nnQG2
+I@H5Q:T1i5GG4TdY=CH7dW1
+R0
+w1787815505
+8alu4_tb.v
+Falu4_tb.v
+!i122 1
+L0 3 87
+R1
+R2
+r1
+!s85 0
+31
+!s108 1787815685.000000
+!s107 alu4_tb.v|
+!s90 -reportprogress|300|alu4_tb.v|
+!i113 1
+R3

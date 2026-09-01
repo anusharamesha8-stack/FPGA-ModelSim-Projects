@@ -1,0 +1,52 @@
+'timescale 150ns
+module tb_register_8bit;
+
+    logic clk;
+    logic reset;
+    logic enable;
+    logic [7:0] d;
+    logic [7:0] q;
+
+    register_8bit uut (
+        .clk(clk),
+        .reset(reset),
+        .enable(enable),
+        .data_in(d),
+        .data_out(q)
+    );
+
+    
+    always #5 clk = ~clk;
+
+    initial begin
+        clk = 0;
+        reset = 1;
+        enable = 0;
+add wave *
+        d = 8'b00000000;
+
+        #10;
+        reset = 0;
+
+        
+        enable = 1;
+        d = 8'b10101010;
+
+        #10;
+
+        
+        enable = 0;
+       d = 8'b11110000;
+
+        #10;
+
+        
+        enable = 1;
+        d = 8'b11001100;
+
+        #10;
+
+        $finish;
+    end
+
+endmodule

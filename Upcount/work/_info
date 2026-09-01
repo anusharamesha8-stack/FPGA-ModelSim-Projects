@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2021.1 2021.02, Feb  3 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount
+vtb_up_counter_4bit
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1788245014
+!i10b 1
+!s100 _hPRBA@`CRXGG:KKnzF^90
+I2h351]FCWgfcNY;8QCl]J3
+S1
+R0
+w1788244914
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc_tb.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc_tb.sv
+!i122 3
+L0 3 27
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OV;L;2021.1;73
+r1
+!s85 0
+31
+Z5 !s108 1788245014.000000
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc_tb.sv|
+!i113 1
+Z6 o-work work -sv
+Z7 tCvgOpt 0
+vup_counter_4bit
+R1
+R2
+!i10b 1
+!s100 KOTmG[nkBB2i?^?MfT1M@0
+IeSX5X<_G?^>b<4NT`[I3Y3
+S1
+R0
+w1788244198
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc.sv
+!i122 2
+L0 1 12
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount/upc.sv|
+!i113 1
+R6
+R7

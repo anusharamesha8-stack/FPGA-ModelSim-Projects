@@ -1,0 +1,15 @@
+4bit.sv {1 {vlog -work work -sv -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
+-- Compiling module register_4bit
+
+Top level modules:
+	register_4bit
+
+} {} {}} 4bit_tb.sv {1 {vlog -work work -sv -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit_tb.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
+-- Compiling module tb_register_4bit
+
+Top level modules:
+	tb_register_4bit
+
+} {} {}}

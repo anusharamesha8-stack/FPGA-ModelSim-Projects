@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2021.1 2021.02, Feb  3 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF
+vregister_4bit
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z1 !s110 1788239582
+!i10b 1
+!s100 W^V637zn2?QlSl1T0a]?=0
+IFT5zh;S9oI7?MEFgVk_>m1
+S1
+Z2 dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg
+w1788238888
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit.sv
+!i122 7
+L0 1 16
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OV;L;2021.1;73
+r1
+!s85 0
+31
+Z5 !s108 1788239582.000000
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit.sv|
+!i113 1
+Z6 o-work work -sv
+Z7 tCvgOpt 0
+vtb_register_4bit
+R0
+R1
+!i10b 1
+!s100 Oj4oz4VaVP4lM7Ih4N[3R0
+Ik@:4J5e1GmQePfNF]X2Qc3
+S1
+R2
+w1788239335
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit_tb.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit_tb.sv
+!i122 8
+L0 1 56
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/4BitReg/4bit_tb.sv|
+!i113 1
+R6
+R7

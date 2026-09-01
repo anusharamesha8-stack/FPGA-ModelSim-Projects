@@ -1,0 +1,8 @@
+dff.v {1 {vlog -work work -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/DFF/dff.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
+-- Compiling module d_ff
+
+Top level modules:
+	d_ff
+
+} {} {}}

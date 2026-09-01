@@ -1,0 +1,35 @@
+m255
+K4
+z2
+!s11f vlog 2021.1 2021.02, Feb  3 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Upcount
+vtraffic_light
+DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1788247646
+!i10b 1
+!s100 0RboDf;_Wc@zJ>7R?CZTe2
+I6e91EDK0n72nXQo15RC<l0
+S1
+dC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Traffic
+w1788247637
+8C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Traffic/tc.sv
+FC:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Traffic/tc.sv
+!i122 0
+L0 1 69
+VDg1SIo80bB@j0V0VzS_@n1
+OV;L;2021.1;73
+r1
+!s85 0
+31
+!s108 1788247646.000000
+!s107 C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Traffic/tc.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/Traffic/tc.sv|
+!i113 1
+o-work work -sv
+tCvgOpt 0
