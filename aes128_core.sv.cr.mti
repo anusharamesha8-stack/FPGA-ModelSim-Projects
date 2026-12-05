@@ -1,9 +1,0 @@
-aes128_core.sv {1 {vlog -work work -sv -stats=none {C:/Users/Anusha R/OneDrive/Desktop/FPGA/ModelSim/Projects/AES_Cryptograph/aes128_core.sv}
-Model Technology ModelSim - Intel FPGA Edition vlog 2021.1 Compiler 2021.02 Feb  3 2021
--- Compiling module aes128_core
--- Importing package aes_pkg
-
-Top level modules:
-	aes128_core
-
-} {} {}}
